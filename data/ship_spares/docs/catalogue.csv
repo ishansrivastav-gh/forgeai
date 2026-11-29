@@ -1,0 +1,37 @@
+part_no,part_name,category,vessel_class,maker,unit_price_usd,lead_time_days,supplier,min_order_qty,criticality
+NMS-1001,Fuel injector nozzle,Main engine,Panamax Bulk,MAN B&W,1240.00,21,Nordhaven Marine Supply,4,critical
+NMS-1002,Exhaust valve spindle,Main engine,Panamax Bulk,MAN B&W,6850.00,45,Nordhaven Marine Supply,1,critical
+NMS-1003,Cylinder liner O-ring kit,Main engine,Panamax Bulk,MAN B&W,385.00,14,Nordhaven Marine Supply,2,standard
+NMS-1004,Turbocharger cartridge,Main engine,Aframax Tanker,ABB,48200.00,60,Nordhaven Marine Supply,1,critical
+NMS-1005,Starting air valve,Main engine,Aframax Tanker,MAN B&W,3120.00,30,Nordhaven Marine Supply,1,critical
+NMS-1006,Fuel pump plunger and barrel,Main engine,Aframax Tanker,MAN B&W,4475.00,35,Nordhaven Marine Supply,1,critical
+NMS-2001,Purifier bowl seal ring set,Auxiliary,Panamax Bulk,Alfa Laval,96.50,10,Nordhaven Marine Supply,5,standard
+NMS-2002,Purifier vertical shaft bearing,Auxiliary,Aframax Tanker,Alfa Laval,742.00,18,Nordhaven Marine Supply,2,standard
+NMS-2003,Air compressor valve plate,Auxiliary,MR Tanker,Sperre,518.00,16,Nordhaven Marine Supply,2,standard
+NMS-3001,Cargo pump mechanical seal,Cargo system,Aframax Tanker,Framo,2960.00,28,Nordhaven Marine Supply,1,critical
+NMS-3002,Inert gas blower bearing,Cargo system,Aframax Tanker,Wartsila,1180.00,25,Nordhaven Marine Supply,2,standard
+NMS-4001,Steering gear hydraulic pump,Deck machinery,Panamax Bulk,Rolls-Royce,15400.00,50,Nordhaven Marine Supply,1,critical
+SPC-1001,Generator engine fuel injector,Auxiliary,Handymax Bulk,Yanmar,890.00,12,Seacrest Parts Co,4,critical
+SPC-1002,Generator engine piston ring set,Auxiliary,Handymax Bulk,Yanmar,410.00,12,Seacrest Parts Co,2,standard
+SPC-1003,Generator engine connecting rod bearing,Auxiliary,Handymax Bulk,Yanmar,265.00,9,Seacrest Parts Co,2,standard
+SPC-1004,Main engine fuel filter element,Main engine,Feeder Container,Wartsila,74.00,5,Seacrest Parts Co,10,standard
+SPC-1005,Main engine cylinder head gasket,Main engine,Feeder Container,Wartsila,1325.00,20,Seacrest Parts Co,1,critical
+SPC-1006,Turbocharger nozzle ring,Main engine,Feeder Container,Napier,9750.00,40,Seacrest Parts Co,1,critical
+SPC-2001,Ballast pump impeller,Pumps,Handymax Bulk,Shinko,1890.00,15,Seacrest Parts Co,1,standard
+SPC-2002,Fire pump mechanical seal,Pumps,MR Tanker,Shinko,640.00,8,Seacrest Parts Co,2,critical
+SPC-2003,Bilge pump impeller EQ,Pumps,Feeder Container,Approved equivalent,310.00,6,Seacrest Parts Co,2,standard
+SPC-2004,Sea water cooling pump shaft sleeve,Pumps,MR Tanker,Shinko,455.00,10,Seacrest Parts Co,2,standard
+SPC-3001,Mooring winch brake lining,Deck machinery,Handymax Bulk,Kawasaki,780.00,14,Seacrest Parts Co,2,standard
+SPC-3002,Hatch cover rubber packing 10m,Deck machinery,Handymax Bulk,MacGregor,215.00,7,Seacrest Parts Co,5,standard
+SPC-3003,Crane slewing bearing seal,Deck machinery,Handymax Bulk,TTS,1460.00,25,Seacrest Parts Co,1,standard
+SPC-4001,ECDIS backup power supply unit,Navigation,MR Tanker,JRC,2240.00,21,Seacrest Parts Co,1,critical
+SPC-4002,Radar magnetron,Navigation,Feeder Container,Furuno,1675.00,10,Seacrest Parts Co,1,critical
+SPC-4003,Gyro compass gyrosphere EQ,Navigation,Feeder Container,Approved equivalent,7300.00,30,Seacrest Parts Co,1,critical
+KES-1001,Oily water separator 15ppm sensor,Environmental,MR Tanker,Deckma,2890.00,20,Kestrel Engineering,1,critical
+KES-1002,Sewage treatment plant blower,Environmental,Panamax Bulk,Hamworthy,1950.00,24,Kestrel Engineering,1,standard
+KES-1003,Ballast water treatment UV lamp,Environmental,Aframax Tanker,Alfa Laval,1320.00,18,Kestrel Engineering,4,critical
+KES-2001,Lifeboat release hook overhaul kit,Safety,Panamax Bulk,Schat-Harding,3480.00,35,Kestrel Engineering,1,critical
+KES-2002,Fixed CO2 system cylinder valve,Safety,MR Tanker,Kidde,560.00,15,Kestrel Engineering,2,critical
+KES-2003,Breathing apparatus cylinder 6.8L,Safety,Feeder Container,Drager,690.00,12,Kestrel Engineering,2,standard
+KES-3001,Boiler burner nozzle,Auxiliary,Aframax Tanker,Aalborg,415.00,14,Kestrel Engineering,2,standard
+KES-3002,Boiler water level gauge glass,Auxiliary,MR Tanker,Aalborg,128.00,7,Kestrel Engineering,4,standard
