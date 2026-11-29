@@ -1,0 +1,46 @@
+﻿{
+  "mode": "auto",
+  "data_dir": "data/hr_policy",
+  "questions": [
+    "What tone and style guidelines should the assistant follow beyond being short and friendly?",
+    "Are there any topics or policy areas that should be explicitly excluded or escalated to a human responder?",
+    "Which specific policy documents or sections should the assistant reference when answering each type of question?",
+    "Should the assistant provide links or direct references to the PDF documents, and if so, in what format?",
+    "Is there a preferred method for handling questions about policies that are not covered in the provided documents?"
+  ],
+  "answers": [
+    {
+      "question": "What tone and style guidelines should the assistant follow beyond being short and friendly?",
+      "answer": "The assistant should use a concise, approachable tone, avoid jargon, and keep responses brief and helpful.",
+      "source": "auto"
+    },
+    {
+      "question": "Are there any topics or policy areas that should be explicitly excluded or escalated to a human responder?",
+      "answer": "No answer; assume the brief's wording and refuse anything the documents do not cover.",
+      "source": "auto"
+    },
+    {
+      "question": "Which specific policy documents or sections should the assistant reference when answering each type of question?",
+      "answer": "No answer; assume the brief's wording and refuse anything the documents do not cover.",
+      "source": "auto"
+    },
+    {
+      "question": "Should the assistant provide links or direct references to the PDF documents, and if so, in what format?",
+      "answer": "No answer; assume the brief's wording and refuse anything the documents do not cover.",
+      "source": "auto"
+    },
+    {
+      "question": "Is there a preferred method for handling questions about policies that are not covered in the provided documents?",
+      "answer": "No answer; assume the brief's wording and refuse anything the documents do not cover.",
+      "source": "auto"
+    }
+  ],
+  "tokens": {
+    "calls": 3,
+    "prompt_tokens": 3436,
+    "completion_tokens": 348,
+    "validation_failures": 0,
+    "estimated_calls": 0,
+    "total_tokens": 3784
+  }
+}

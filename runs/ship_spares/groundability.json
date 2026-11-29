@@ -1,0 +1,99 @@
+{
+  "requirements_name": "ship_spares",
+  "topics": [
+    {
+      "verdict": "PARTIAL",
+      "evidence_quote": "Seacrest supplies both OEM parts and approved-equivalent parts.",
+      "source_doc": "seacrest_supply_terms.md",
+      "chunk_id": "seacrest_supply_terms.md#0",
+      "reason": "The excerpts provide specific part data and supplier terms but do not contain the full catalogue or a method to search for arbitrary spare parts.",
+      "topic": "find spare part catalogue",
+      "quote_verified": true,
+      "final_verdict": "PARTIAL"
+    },
+    {
+      "verdict": "SUPPORTED",
+      "evidence_quote": "Lead times shown in the catalogue are standard lead times in calendar days from order confirmation to readiness for dispatch at Rotterdam.",
+      "source_doc": "nordhaven_supply_terms.pdf",
+      "chunk_id": "nordhaven_supply_terms.pdf#1",
+      "reason": "The excerpts provide specific unit prices and lead times for various parts in the catalogue, along with general terms defining lead time calculation and expedited service options.",
+      "topic": "price and lead time",
+      "quote_verified": true,
+      "final_verdict": "SUPPORTED"
+    },
+    {
+      "verdict": "PARTIAL",
+      "evidence_quote": "As a default, order from the supplier closest to the vessel's next port: Nordhaven for Northern European ports, Seacrest for South-East Asian ports and Kestrel for Indian ports.",
+      "source_doc": "fleet_procurement_guidelines.md",
+      "chunk_id": "fleet_procurement_guidelines.md#1",
+      "reason": "The excerpts provide supplier names, lead times, and selection rules, but lack contact details, addresses, or specific terms of service.",
+      "topic": "supplier details",
+      "quote_verified": true,
+      "final_verdict": "PARTIAL"
+    },
+    {
+      "verdict": "PARTIAL",
+      "evidence_quote": "Orders with a total value above USD 25,000 receive a volume discount of 5% on the parts value.",
+      "source_doc": "nordhaven_supply_terms.pdf",
+      "chunk_id": "nordhaven_supply_terms.pdf#1",
+      "reason": "The excerpts provide specific rules for discounts, delivery charges, and payment terms, but they do not contain a comprehensive formula or step-by-step guide for calculating the final total cost of an order.",
+      "topic": "total cost calculation",
+      "quote_verified": true,
+      "final_verdict": "PARTIAL"
+    },
+    {
+      "verdict": "SUPPORTED",
+      "evidence_quote": "Up to USD 5,000: approved by the vessel's technical superintendent.",
+      "source_doc": "fleet_procurement_guidelines.md",
+      "chunk_id": "fleet_procurement_guidelines.md#2",
+      "reason": "The excerpts explicitly define the approval hierarchy based on purchase order value, listing the specific roles (Technical Superintendent, Technical Manager, Fleet Director) and their corresponding monetary limits.",
+      "topic": "approval hierarchy",
+      "quote_verified": true,
+      "final_verdict": "SUPPORTED"
+    },
+    {
+      "verdict": "SUPPORTED",
+      "evidence_quote": "At least three competitive quotations are required for any purchase order above USD 10,000, unless the part is available only from the OEM or through a single approved supplier.",
+      "source_doc": "fleet_procurement_guidelines.md",
+      "chunk_id": "fleet_procurement_guidelines.md#2",
+      "reason": "The excerpts explicitly state the threshold and conditions under which competitive quotations are required for purchase orders.",
+      "topic": "quotes required",
+      "quote_verified": true,
+      "final_verdict": "SUPPORTED"
+    },
+    {
+      "verdict": "SUPPORTED",
+      "evidence_quote": "Standard payment terms are 30 days from the invoice date.",
+      "source_doc": "seacrest_supply_terms.md",
+      "chunk_id": "seacrest_supply_terms.md#1",
+      "reason": "The excerpts explicitly detail payment terms, including due dates, early payment discounts, and advance payment requirements for specific suppliers.",
+      "topic": "supplier payment terms",
+      "quote_verified": true,
+      "final_verdict": "SUPPORTED"
+    },
+    {
+      "verdict": "SUPPORTED",
+      "evidence_quote": "Returns are accepted within 14 days of delivery for unused parts in original packing, subject to a 15% restocking fee.",
+      "source_doc": "seacrest_supply_terms.md",
+      "chunk_id": "seacrest_supply_terms.md#3",
+      "reason": "The excerpts provide specific warranty durations and return policies including timeframes, conditions, and fees for multiple suppliers.",
+      "topic": "warranty and return terms",
+      "quote_verified": true,
+      "final_verdict": "SUPPORTED"
+    },
+    {
+      "verdict": "PARTIAL",
+      "evidence_quote": "Prices exclude packing for sea freight, delivery charges and any taxes.",
+      "source_doc": "nordhaven_supply_terms.pdf",
+      "chunk_id": "nordhaven_supply_terms.pdf#0",
+      "reason": "[downgraded: evidence chunk shares only 25% of the topic's key terms] The excerpts state that prices exclude taxes and delivery charges, but they do not provide specific rules, rates, or procedures for calculating or paying customs duties and import charges.",
+      "topic": "customs duty and import charges",
+      "quote_verified": true,
+      "final_verdict": "UNSUPPORTED"
+    }
+  ],
+  "gaps": [
+    "customs duty and import charges"
+  ],
+  "created_at": "2026-11-29T18:37:29+00:00"
+}

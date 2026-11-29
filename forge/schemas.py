@@ -75,6 +75,32 @@ class Requirements(Base):
         return [str(x).strip() for x in _to_list(v) if str(x).strip()]
 
 
+class AutoAnswers(Base):
+    """LLM output in --auto mode: one best-assumption answer per question, same order."""
+    answers: list[str] = Field(default_factory=list)
+
+    @field_validator("answers", mode="before")
+    @classmethod
+    def _lists(cls, v: Any) -> list[str]:
+        if isinstance(v, list):
+            return [a.get("answer", "") if isinstance(a, dict) else str(a) for a in v]
+        return [str(x) for x in _to_list(v)]
+
+
+class RequirementsDraft(Base):
+    """LLM output: the requirement fields (name, brief, assumptions are filled in by code)."""
+    scope: str
+    audience: str
+    tone: str
+    must_answer_topics: list[str] = Field(default_factory=list)
+    must_refuse_topics: list[str] = Field(default_factory=list)
+
+    @field_validator("must_answer_topics", "must_refuse_topics", mode="before")
+    @classmethod
+    def _lists(cls, v: Any) -> list[str]:
+        return [str(x).strip() for x in _to_list(v) if str(x).strip()]
+
+
 # =============================================================== R2 groundability
 Support = Literal["SUPPORTED", "PARTIAL", "UNSUPPORTED"]
 

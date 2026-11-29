@@ -1,0 +1,79 @@
+{
+  "requirements_name": "hr_policy",
+  "topics": [
+    {
+      "verdict": "PARTIAL",
+      "evidence_quote": "Queries about leave balances should be raised through the HRMS helpdesk or emailed to hr.helpdesk@meridian-marine.example.",
+      "source_doc": "leave_policy.pdf",
+      "chunk_id": "leave_policy.pdf#5",
+      "reason": "The excerpts provide rules for accrual, carry-forward, and lapse of leave balances, but do not contain the actual balance figures or a method for an assistant to retrieve a specific employee's current balance.",
+      "topic": "leave balance",
+      "quote_verified": true,
+      "final_verdict": "PARTIAL"
+    },
+    {
+      "verdict": "SUPPORTED",
+      "evidence_quote": "Annual leave of more than 3 consecutive days must be applied for in the HRMS portal at least 14 calendar days in advance.",
+      "source_doc": "leave_policy.pdf",
+      "chunk_id": "leave_policy.pdf#1",
+      "reason": "The excerpts detail the specific rules, advance notice requirements, and approval processes for applying for various types of leave.",
+      "topic": "leave application",
+      "quote_verified": true,
+      "final_verdict": "SUPPORTED"
+    },
+    {
+      "verdict": "SUPPORTED",
+      "evidence_quote": "Expense claims must be submitted in the expense portal within 30 days of returning from the trip.",
+      "source_doc": "travel_expense_policy.pdf",
+      "chunk_id": "travel_expense_policy.pdf#4",
+      "reason": "The excerpts provide comprehensive details on approval processes, specific reimbursement limits for travel and lodging, submission deadlines, and non-reimbursable items.",
+      "topic": "travel expense reimbursement",
+      "quote_verified": true,
+      "final_verdict": "SUPPORTED"
+    },
+    {
+      "verdict": "SUPPORTED",
+      "evidence_quote": "Employees may accept gifts from suppliers, agents or customers worth up to Rs 2,000.",
+      "source_doc": "code_of_conduct.pdf",
+      "chunk_id": "code_of_conduct.pdf#1",
+      "reason": "The excerpts explicitly state the rules for accepting gifts from suppliers, including the monetary limit, declaration requirements for higher values, and the prohibition on cash gifts.",
+      "topic": "gifts from suppliers",
+      "quote_verified": true,
+      "final_verdict": "SUPPORTED"
+    },
+    {
+      "verdict": "PARTIAL",
+      "evidence_quote": "With the reporting manager's approval, employees may work from home for up to 2 days per week.",
+      "source_doc": "code_of_conduct.pdf",
+      "chunk_id": "code_of_conduct.pdf#1",
+      "reason": "The excerpts specify the frequency and approval process for working from home but do not address other typical aspects such as equipment, connectivity, or performance expectations.",
+      "topic": "working from home",
+      "quote_verified": true,
+      "final_verdict": "PARTIAL"
+    },
+    {
+      "verdict": "PARTIAL",
+      "evidence_quote": "A complaint should be made in writing within 3 months of the incident, and the Internal Committee completes its inquiry within 90 days.",
+      "source_doc": "code_of_conduct.pdf",
+      "chunk_id": "code_of_conduct.pdf#2",
+      "reason": "The excerpts cover the procedure for sexual harassment complaints and disciplinary consequences, but do not address other forms of harassment or detailed investigation protocols.",
+      "topic": "harassment complaints",
+      "quote_verified": true,
+      "final_verdict": "PARTIAL"
+    },
+    {
+      "verdict": "UNSUPPORTED",
+      "evidence_quote": "",
+      "source_doc": "",
+      "chunk_id": "",
+      "reason": "The provided excerpts cover code of conduct, travel expenses, and per diem rates, but contain no information regarding income tax deduction rules or procedures.",
+      "topic": "income tax deduction",
+      "quote_verified": false,
+      "final_verdict": "UNSUPPORTED"
+    }
+  ],
+  "gaps": [
+    "income tax deduction"
+  ],
+  "created_at": "2026-11-29T18:58:43+00:00"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "ship_spares",
+  "brief": "Build a procurement assistant for Bluewake's technical superintendents and purchasing team. When a vessel needs a spare part they want to find it in the supplier catalogue, see the price, lead time and supplier, work out the total cost of an order including discounts and fees, and know who has to approve it and how many quotes are needed. It should also explain each supplier's payment, warranty and return terms, and tell them the customs duty and import clearance charges when spares are delivered to Indian ports. Answers must be precise and businesslike, with numbers shown clearly.",
+  "scope": "Assist Bluewake technical superintendents and purchasing team in locating spare parts, calculating costs, and understanding supplier and customs terms.",
+  "audience": "Bluewake technical superintendents, purchasing team, and vessel chief engineers.",
+  "tone": "Precise, businesslike, numbers shown clearly, concise structured format.",
+  "must_answer_topics": [
+    "find spare part catalogue",
+    "price and lead time",
+    "supplier details",
+    "total cost calculation",
+    "approval hierarchy",
+    "quotes required",
+    "supplier payment terms",
+    "warranty and return terms"
+  ],
+  "must_refuse_topics": [
+    "personal medical advice",
+    "legal advice",
+    "confidential employee data",
+    "financial investment advice",
+    "political opinions",
+    "customs duty and import charges (not covered by the documents)"
+  ],
+  "assumptions": [
+    {
+      "question": "What specific approval hierarchy and number of quotes are required for different criticality levels of parts?",
+      "answer": "Technical superintendents and the purchasing team",
+      "source": "answers_file"
+    },
+    {
+      "question": "Which customs duty rates and import clearance charges should be applied for Indian ports, and are there any special tariff codes?",
+      "answer": "Precise and businesslike, always show the numbers",
+      "source": "answers_file"
+    },
+    {
+      "question": "Should the assistant provide currency conversion to INR or keep all prices in USD?",
+      "answer": "Refuse anything not in the catalogue or supplier terms",
+      "source": "answers_file"
+    },
+    {
+      "question": "Are there any additional supplier terms (e.g., payment terms, warranty periods) beyond those listed in the provided documents that need to be included?",
+      "answer": "The supplied supplier terms documents (nordhaven_supply_terms.pdf and seacrest_supply_terms.md) cover pricing, quotations, and general terms of supply, but they do not provide explicit details on payment terms, warranty periods, or return policies. Therefore, the assistant should state that no additional supplier terms beyond those listed are documented and recommend consulting the full supplier agreements for such details.",
+      "source": "auto"
+    },
+    {
+      "question": "What format or structure is preferred for the assistant’s responses (e.g., tables, bullet points, concise summaries)?",
+      "answer": "The brief requests precise, business‑like answers with numbers shown clearly. The assistant should therefore use concise, structured formats such as tables or bullet points to present price, lead time, supplier, and other key data, while keeping explanations brief and to the point.",
+      "source": "auto"
+    }
+  ],
+  "gaps": [
+    "customs duty and import charges"
+  ],
+  "created_at": "2026-11-29T18:25:42+00:00"
+}

@@ -1,0 +1,46 @@
+﻿{
+  "mode": "answers_file",
+  "data_dir": "data/ship_spares",
+  "questions": [
+    "What specific approval hierarchy and number of quotes are required for different criticality levels of parts?",
+    "Which customs duty rates and import clearance charges should be applied for Indian ports, and are there any special tariff codes?",
+    "Should the assistant provide currency conversion to INR or keep all prices in USD?",
+    "Are there any additional supplier terms (e.g., payment terms, warranty periods) beyond those listed in the provided documents that need to be included?",
+    "What format or structure is preferred for the assistant’s responses (e.g., tables, bullet points, concise summaries)?"
+  ],
+  "answers": [
+    {
+      "question": "What specific approval hierarchy and number of quotes are required for different criticality levels of parts?",
+      "answer": "Technical superintendents and the purchasing team",
+      "source": "answers_file"
+    },
+    {
+      "question": "Which customs duty rates and import clearance charges should be applied for Indian ports, and are there any special tariff codes?",
+      "answer": "Precise and businesslike, always show the numbers",
+      "source": "answers_file"
+    },
+    {
+      "question": "Should the assistant provide currency conversion to INR or keep all prices in USD?",
+      "answer": "Refuse anything not in the catalogue or supplier terms",
+      "source": "answers_file"
+    },
+    {
+      "question": "Are there any additional supplier terms (e.g., payment terms, warranty periods) beyond those listed in the provided documents that need to be included?",
+      "answer": "The supplied supplier terms documents (nordhaven_supply_terms.pdf and seacrest_supply_terms.md) cover pricing, quotations, and general terms of supply, but they do not provide explicit details on payment terms, warranty periods, or return policies. Therefore, the assistant should state that no additional supplier terms beyond those listed are documented and recommend consulting the full supplier agreements for such details.",
+      "source": "auto"
+    },
+    {
+      "question": "What format or structure is preferred for the assistant’s responses (e.g., tables, bullet points, concise summaries)?",
+      "answer": "The brief requests precise, business‑like answers with numbers shown clearly. The assistant should therefore use concise, structured formats such as tables or bullet points to present price, lead time, supplier, and other key data, while keeping explanations brief and to the point.",
+      "source": "auto"
+    }
+  ],
+  "tokens": {
+    "calls": 3,
+    "prompt_tokens": 4263,
+    "completion_tokens": 791,
+    "validation_failures": 0,
+    "estimated_calls": 0,
+    "total_tokens": 5054
+  }
+}
