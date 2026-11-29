@@ -249,8 +249,10 @@ class LLMClient:
             except (json.JSONDecodeError, ValidationError, ValueError, TypeError) as e:
                 last_err = e
             except BadRequestError as e:  # Groq: 400 json_validate_failed when output isn't JSON
-                if "json_validate_failed" not in str(e) and "failed_generation" not in str(e):
-                    raise
+                msg = str(e)
+                if not any(k in msg for k in ("json_validate_failed", "failed_generation", "called a tool",
+                                              "tool_use_failed")):
+                    raise  # Groq 400s for non-JSON or a native tool call are treated as invalid output
                 last_err = e
             if attempt == 1:
                 msgs = msgs + [

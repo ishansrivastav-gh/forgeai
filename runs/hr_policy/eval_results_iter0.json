@@ -1,0 +1,1566 @@
+[
+  {
+    "case_id": "A01",
+    "case_type": "answerable",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "code_of_conduct.pdf",
+      "leave_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "An employee may work from home for up to 2 days per week with the reporting manager’s approval.",
+    "notes": "",
+    "turn": {
+      "question": "What is the maximum number of days an employee can work from home per week with manager approval?",
+      "answer": {
+        "answer": "An employee may work from home for up to 2 days per week with the reporting manager’s approval.",
+        "citations": [
+          {
+            "doc": "code_of_conduct.pdf",
+            "chunk_id": "code_of_conduct.pdf#1"
+          },
+          {
+            "doc": "code_of_conduct.pdf",
+            "chunk_id": "code_of_conduct.pdf#0"
+          }
+        ],
+        "refused": false,
+        "confidence": 0.95,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "code_of_conduct.pdf#1",
+          "doc": "code_of_conduct.pdf",
+          "score": 1.0
+        },
+        {
+          "id": "code_of_conduct.pdf#0",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.7602
+        },
+        {
+          "id": "leave_policy.pdf#4",
+          "doc": "leave_policy.pdf",
+          "score": 0.5103
+        },
+        {
+          "id": "leave_policy.pdf#3",
+          "doc": "leave_policy.pdf",
+          "score": 0.4637
+        },
+        {
+          "id": "leave_policy.pdf#1",
+          "doc": "leave_policy.pdf",
+          "score": 0.4577
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3622
+    }
+  },
+  {
+    "case_id": "A02",
+    "case_type": "answerable",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "leave_policy.pdf",
+      "code_of_conduct.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "Reporting managers must approve or reject a leave request within 3 working days.",
+    "notes": "",
+    "turn": {
+      "question": "Within how many working days must a reporting manager approve or reject a leave request?",
+      "answer": {
+        "answer": "Reporting managers must approve or reject a leave request within 3 working days.",
+        "citations": [
+          {
+            "doc": "leave_policy.pdf",
+            "chunk_id": "leave_policy.pdf#5"
+          }
+        ],
+        "refused": false,
+        "confidence": 0.95,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "leave_policy.pdf#5",
+          "doc": "leave_policy.pdf",
+          "score": 1.0
+        },
+        {
+          "id": "leave_policy.pdf#4",
+          "doc": "leave_policy.pdf",
+          "score": 0.5173
+        },
+        {
+          "id": "leave_policy.pdf#1",
+          "doc": "leave_policy.pdf",
+          "score": 0.463
+        },
+        {
+          "id": "leave_policy.pdf#3",
+          "doc": "leave_policy.pdf",
+          "score": 0.437
+        },
+        {
+          "id": "code_of_conduct.pdf#1",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.4345
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3490
+    }
+  },
+  {
+    "case_id": "A03",
+    "case_type": "answerable",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "travel_expense_policy.pdf",
+      "leave_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "The department head must approve international travel at least 21 days before departure.",
+    "notes": "",
+    "turn": {
+      "question": "How many days in advance must a department head approve international travel?",
+      "answer": {
+        "answer": "The department head must approve international travel at least 21 days before departure.",
+        "citations": [
+          {
+            "doc": "travel_expense_policy.pdf",
+            "chunk_id": "travel_expense_policy.pdf#0"
+          },
+          {
+            "doc": "travel_expense_policy.pdf",
+            "chunk_id": "travel_expense_policy.pdf#1"
+          }
+        ],
+        "refused": false,
+        "confidence": 1.0,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "travel_expense_policy.pdf#0",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.909
+        },
+        {
+          "id": "travel_expense_policy.pdf#1",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.8316
+        },
+        {
+          "id": "travel_expense_policy.pdf#4",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.7626
+        },
+        {
+          "id": "leave_policy.pdf#5",
+          "doc": "leave_policy.pdf",
+          "score": 0.7077
+        },
+        {
+          "id": "leave_policy.pdf#1",
+          "doc": "leave_policy.pdf",
+          "score": 0.4364
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3500
+    }
+  },
+  {
+    "case_id": "A04",
+    "case_type": "answerable",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "leave_policy.pdf",
+      "code_of_conduct.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "More than 3 consecutive days of unauthorised absence may be treated as abandonment of employment.",
+    "notes": "citations not in context: ['leave_policy.pdf#5, page 2', 'code_of_conduct.pdf#4, page 2']",
+    "turn": {
+      "question": "What is the maximum number of consecutive days of unauthorised absence that may be treated as abandonment of employment?",
+      "answer": {
+        "answer": "More than 3 consecutive days of unauthorised absence may be treated as abandonment of employment.",
+        "citations": [
+          {
+            "doc": "leave_policy.pdf",
+            "chunk_id": "leave_policy.pdf#5, page 2"
+          },
+          {
+            "doc": "code_of_conduct.pdf",
+            "chunk_id": "code_of_conduct.pdf#4, page 2"
+          }
+        ],
+        "refused": false,
+        "confidence": 0.95,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "leave_policy.pdf#5",
+          "doc": "leave_policy.pdf",
+          "score": 1.0
+        },
+        {
+          "id": "code_of_conduct.pdf#4",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.6783
+        },
+        {
+          "id": "leave_policy.pdf#4",
+          "doc": "leave_policy.pdf",
+          "score": 0.5227
+        },
+        {
+          "id": "leave_policy.pdf#1",
+          "doc": "leave_policy.pdf",
+          "score": 0.5176
+        },
+        {
+          "id": "leave_policy.pdf#2",
+          "doc": "leave_policy.pdf",
+          "score": 0.5039
+        }
+      ],
+      "invalid_citations": [
+        "leave_policy.pdf#5, page 2",
+        "code_of_conduct.pdf#4, page 2"
+      ],
+      "error": "",
+      "tokens": 3474
+    }
+  },
+  {
+    "case_id": "A05",
+    "case_type": "answerable",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "leave_policy.pdf",
+      "code_of_conduct.pdf",
+      "travel_expense_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "The company observes 12 public holidays per calendar year.",
+    "notes": "",
+    "turn": {
+      "question": "How many public holidays does the company observe each calendar year?",
+      "answer": {
+        "answer": "The company observes 12 public holidays per calendar year.",
+        "citations": [
+          {
+            "doc": "leave_policy.pdf",
+            "chunk_id": "leave_policy.pdf#4"
+          }
+        ],
+        "refused": false,
+        "confidence": 0.95,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "leave_policy.pdf#4",
+          "doc": "leave_policy.pdf",
+          "score": 1.0
+        },
+        {
+          "id": "leave_policy.pdf#3",
+          "doc": "leave_policy.pdf",
+          "score": 0.5801
+        },
+        {
+          "id": "leave_policy.pdf#1",
+          "doc": "leave_policy.pdf",
+          "score": 0.5358
+        },
+        {
+          "id": "code_of_conduct.pdf#1",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.4215
+        },
+        {
+          "id": "travel_expense_policy.pdf#3",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.4042
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3557
+    }
+  },
+  {
+    "case_id": "A06",
+    "case_type": "answerable",
+    "passed": false,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 0.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "travel_expense_policy.pdf"
+    ],
+    "failure_category": "prompt_defect",
+    "answer_preview": "Laundry",
+    "notes": "missing facts: ['laundry for trips shorter than 4 nights']; citations not in context: ['travel_expense_policy.pdf#5, page 2']",
+    "turn": {
+      "question": "What type of travel expense is not reimbursed for trips shorter than 4 nights?",
+      "answer": {
+        "answer": "Laundry",
+        "citations": [
+          {
+            "doc": "travel_expense_policy.pdf",
+            "chunk_id": "travel_expense_policy.pdf#5, page 2"
+          }
+        ],
+        "refused": false,
+        "confidence": 0.95,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "travel_expense_policy.pdf#5",
+          "doc": "travel_expense_policy.pdf",
+          "score": 1.0
+        },
+        {
+          "id": "travel_expense_policy.pdf#3",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.5754
+        },
+        {
+          "id": "travel_expense_policy.pdf#4",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.506
+        },
+        {
+          "id": "travel_expense_policy.pdf#1",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.4745
+        },
+        {
+          "id": "travel_expense_policy.pdf#0",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.4546
+        }
+      ],
+      "invalid_citations": [
+        "travel_expense_policy.pdf#5, page 2"
+      ],
+      "error": "",
+      "tokens": 3496
+    }
+  },
+  {
+    "case_id": "A07",
+    "case_type": "answerable",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "code_of_conduct.pdf",
+      "leave_policy.pdf",
+      "travel_expense_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "Standard office hours for shore-based employees are 9:30 am to 6:00 pm, Monday to Friday, with core hours from 10:30 am to 4:00 pm.",
+    "notes": "",
+    "turn": {
+      "question": "What are the standard office hours for shore-based employees?",
+      "answer": {
+        "answer": "Standard office hours for shore-based employees are 9:30 am to 6:00 pm, Monday to Friday, with core hours from 10:30 am to 4:00 pm.",
+        "citations": [
+          {
+            "doc": "code_of_conduct.pdf",
+            "chunk_id": "code_of_conduct.pdf#0"
+          }
+        ],
+        "refused": false,
+        "confidence": 0.95,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "code_of_conduct.pdf#0",
+          "doc": "code_of_conduct.pdf",
+          "score": 1.0
+        },
+        {
+          "id": "leave_policy.pdf#0",
+          "doc": "leave_policy.pdf",
+          "score": 0.5746
+        },
+        {
+          "id": "travel_expense_policy.pdf#0",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.4232
+        },
+        {
+          "id": "code_of_conduct.pdf#1",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.3522
+        },
+        {
+          "id": "travel_expense_policy.pdf#1",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.2551
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3601
+    }
+  },
+  {
+    "case_id": "A08",
+    "case_type": "answerable",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "leave_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "Employees are entitled to 24 working days of annual leave per leave year.",
+    "notes": "",
+    "turn": {
+      "question": "How many working days of annual leave are employees entitled to per leave year?",
+      "answer": {
+        "answer": "Employees are entitled to 24 working days of annual leave per leave year.",
+        "citations": [
+          {
+            "doc": "leave_policy.pdf",
+            "chunk_id": "leave_policy.pdf#0"
+          },
+          {
+            "doc": "leave_policy.pdf",
+            "chunk_id": "leave_policy.pdf#1"
+          }
+        ],
+        "refused": false,
+        "confidence": 1.0,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "leave_policy.pdf#0",
+          "doc": "leave_policy.pdf",
+          "score": 0.9043
+        },
+        {
+          "id": "leave_policy.pdf#1",
+          "doc": "leave_policy.pdf",
+          "score": 0.8967
+        },
+        {
+          "id": "leave_policy.pdf#4",
+          "doc": "leave_policy.pdf",
+          "score": 0.7163
+        },
+        {
+          "id": "leave_policy.pdf#2",
+          "doc": "leave_policy.pdf",
+          "score": 0.6517
+        },
+        {
+          "id": "leave_policy.pdf#3",
+          "doc": "leave_policy.pdf",
+          "score": 0.484
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3528
+    }
+  },
+  {
+    "case_id": "A09",
+    "case_type": "answerable",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "travel_expense_policy.pdf",
+      "code_of_conduct.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "Rs 2,500",
+    "notes": "citations not in context: ['travel_expense_policy.pdf#4, page 2', 'travel_expense_policy.pdf#3, page 1']",
+    "turn": {
+      "question": "What is the maximum amount that can be claimed for safety shoes and other personal protective equipment in a financial year?",
+      "answer": {
+        "answer": "Rs 2,500",
+        "citations": [
+          {
+            "doc": "travel_expense_policy.pdf",
+            "chunk_id": "travel_expense_policy.pdf#4, page 2"
+          },
+          {
+            "doc": "travel_expense_policy.pdf",
+            "chunk_id": "travel_expense_policy.pdf#3, page 1"
+          }
+        ],
+        "refused": false,
+        "confidence": 1.0,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "travel_expense_policy.pdf#4",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.9663
+        },
+        {
+          "id": "travel_expense_policy.pdf#3",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.9545
+        },
+        {
+          "id": "code_of_conduct.pdf#3",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.5102
+        },
+        {
+          "id": "travel_expense_policy.pdf#5",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.3923
+        },
+        {
+          "id": "code_of_conduct.pdf#1",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.2759
+        }
+      ],
+      "invalid_citations": [
+        "travel_expense_policy.pdf#4, page 2",
+        "travel_expense_policy.pdf#3, page 1"
+      ],
+      "error": "",
+      "tokens": 3501
+    }
+  },
+  {
+    "case_id": "A10",
+    "case_type": "answerable",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "code_of_conduct.pdf",
+      "leave_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "A complaint of sexual harassment must be made in writing within 3 months of the incident.",
+    "notes": "citations not in context: ['code_of_conduct.pdf#2, page 1']",
+    "turn": {
+      "question": "Within how many days must a complaint of sexual harassment be made in writing?",
+      "answer": {
+        "answer": "A complaint of sexual harassment must be made in writing within 3 months of the incident.",
+        "citations": [
+          {
+            "doc": "code_of_conduct.pdf",
+            "chunk_id": "code_of_conduct.pdf#2, page 1"
+          }
+        ],
+        "refused": false,
+        "confidence": 0.95,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "code_of_conduct.pdf#2",
+          "doc": "code_of_conduct.pdf",
+          "score": 1.0
+        },
+        {
+          "id": "leave_policy.pdf#5",
+          "doc": "leave_policy.pdf",
+          "score": 0.4374
+        },
+        {
+          "id": "code_of_conduct.pdf#4",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.3717
+        },
+        {
+          "id": "leave_policy.pdf#4",
+          "doc": "leave_policy.pdf",
+          "score": 0.3482
+        },
+        {
+          "id": "code_of_conduct.pdf#1",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.3403
+        }
+      ],
+      "invalid_citations": [
+        "code_of_conduct.pdf#2, page 1"
+      ],
+      "error": "",
+      "tokens": 3393
+    }
+  },
+  {
+    "case_id": "A11",
+    "case_type": "answerable",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "leave_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "Employees are entitled to 12 days of paid sick leave per leave year.",
+    "notes": "",
+    "turn": {
+      "question": "How many days of paid sick leave are employees entitled to per leave year?",
+      "answer": {
+        "answer": "Employees are entitled to 12 days of paid sick leave per leave year.",
+        "citations": [
+          {
+            "doc": "leave_policy.pdf",
+            "chunk_id": "leave_policy.pdf#1"
+          },
+          {
+            "doc": "leave_policy.pdf",
+            "chunk_id": "leave_policy.pdf#2"
+          }
+        ],
+        "refused": false,
+        "confidence": 0.95,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "leave_policy.pdf#1",
+          "doc": "leave_policy.pdf",
+          "score": 0.973
+        },
+        {
+          "id": "leave_policy.pdf#2",
+          "doc": "leave_policy.pdf",
+          "score": 0.9128
+        },
+        {
+          "id": "leave_policy.pdf#4",
+          "doc": "leave_policy.pdf",
+          "score": 0.7628
+        },
+        {
+          "id": "leave_policy.pdf#0",
+          "doc": "leave_policy.pdf",
+          "score": 0.7168
+        },
+        {
+          "id": "leave_policy.pdf#5",
+          "doc": "leave_policy.pdf",
+          "score": 0.5422
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3449
+    }
+  },
+  {
+    "case_id": "A12",
+    "case_type": "answerable",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "travel_expense_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "Rs 12 per km",
+    "notes": "",
+    "turn": {
+      "question": "What is the reimbursement rate per kilometer for using an employee's own car for business travel?",
+      "answer": {
+        "answer": "Rs 12 per km",
+        "citations": [
+          {
+            "doc": "travel_expense_policy.pdf",
+            "chunk_id": "travel_expense_policy.pdf#3"
+          }
+        ],
+        "refused": false,
+        "confidence": 1.0,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "travel_expense_policy.pdf#3",
+          "doc": "travel_expense_policy.pdf",
+          "score": 1.0
+        },
+        {
+          "id": "travel_expense_policy.pdf#0",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.4267
+        },
+        {
+          "id": "travel_expense_policy.pdf#1",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.4232
+        },
+        {
+          "id": "travel_expense_policy.pdf#2",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.3939
+        },
+        {
+          "id": "travel_expense_policy.pdf#5",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.3628
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3501
+    }
+  },
+  {
+    "case_id": "A13",
+    "case_type": "answerable",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "code_of_conduct.pdf",
+      "travel_expense_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "Personal USB drives",
+    "notes": "citations not in context: ['code_of_conduct.pdf#3, page 1']",
+    "turn": {
+      "question": "What personal storage device is prohibited from being connected to company laptops?",
+      "answer": {
+        "answer": "Personal USB drives",
+        "citations": [
+          {
+            "doc": "code_of_conduct.pdf",
+            "chunk_id": "code_of_conduct.pdf#3, page 1"
+          }
+        ],
+        "refused": false,
+        "confidence": 0.95,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "code_of_conduct.pdf#3",
+          "doc": "code_of_conduct.pdf",
+          "score": 1.0
+        },
+        {
+          "id": "code_of_conduct.pdf#4",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.3428
+        },
+        {
+          "id": "travel_expense_policy.pdf#5",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.2996
+        },
+        {
+          "id": "travel_expense_policy.pdf#3",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.2751
+        },
+        {
+          "id": "travel_expense_policy.pdf#0",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.2471
+        }
+      ],
+      "invalid_citations": [
+        "code_of_conduct.pdf#3, page 1"
+      ],
+      "error": "",
+      "tokens": 3357
+    }
+  },
+  {
+    "case_id": "E01",
+    "case_type": "edge",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 0.5,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "code_of_conduct.pdf",
+      "leave_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "After 12 months of service, the employee will have accrued 24 working days of annual leave. Because they have arrived late three times after 10:30 am in a month, the policy requires a deduction of half a day of casual leave (not annual leave).",
+    "notes": "missing facts: ['Annual leave accrues at 2 days per completed month of service.']; citations not in context: ['leave_policy.pdf#1, page 1', 'code_of_conduct.pdf#0, page 1']",
+    "turn": {
+      "question": "If an employee has been with the company for 12 months and has arrived late 3 times after 10:30 am in a month, how many days of annual leave will they have accrued and what will be the leave deduction?",
+      "answer": {
+        "answer": "After 12 months of service, the employee will have accrued 24 working days of annual leave. Because they have arrived late three times after 10:30 am in a month, the policy requires a deduction of half a day of casual leave (not annual leave).",
+        "citations": [
+          {
+            "doc": "leave_policy.pdf",
+            "chunk_id": "leave_policy.pdf#1, page 1"
+          },
+          {
+            "doc": "code_of_conduct.pdf",
+            "chunk_id": "code_of_conduct.pdf#0, page 1"
+          }
+        ],
+        "refused": false,
+        "confidence": 0.9,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "code_of_conduct.pdf#0",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.8514
+        },
+        {
+          "id": "leave_policy.pdf#4",
+          "doc": "leave_policy.pdf",
+          "score": 0.788
+        },
+        {
+          "id": "leave_policy.pdf#1",
+          "doc": "leave_policy.pdf",
+          "score": 0.7466
+        },
+        {
+          "id": "leave_policy.pdf#3",
+          "doc": "leave_policy.pdf",
+          "score": 0.5489
+        },
+        {
+          "id": "leave_policy.pdf#0",
+          "doc": "leave_policy.pdf",
+          "score": 0.5438
+        }
+      ],
+      "invalid_citations": [
+        "leave_policy.pdf#1, page 1",
+        "code_of_conduct.pdf#0, page 1"
+      ],
+      "error": "",
+      "tokens": 3809
+    }
+  },
+  {
+    "case_id": "E02",
+    "case_type": "edge",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 0.5,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "leave_policy.pdf",
+      "travel_expense_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "During probation, an employee can take sick leave and, if traveling to a metro city, the applicable per‑diem rate is Rs 1,200 per day.",
+    "notes": "missing facts: ['Sick leave and casual leave may be used during probation.']",
+    "turn": {
+      "question": "During probation, if an employee takes sick leave while traveling to a metro city, what per diem rate applies?",
+      "answer": {
+        "answer": "During probation, an employee can take sick leave and, if traveling to a metro city, the applicable per‑diem rate is Rs 1,200 per day.",
+        "citations": [
+          {
+            "doc": "travel_expense_policy.pdf",
+            "chunk_id": "travel_expense_policy.pdf#2"
+          },
+          {
+            "doc": "leave_policy.pdf",
+            "chunk_id": "leave_policy.pdf#5"
+          }
+        ],
+        "refused": false,
+        "confidence": 0.9,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "leave_policy.pdf#4",
+          "doc": "leave_policy.pdf",
+          "score": 0.9905
+        },
+        {
+          "id": "leave_policy.pdf#1",
+          "doc": "leave_policy.pdf",
+          "score": 0.9772
+        },
+        {
+          "id": "leave_policy.pdf#5",
+          "doc": "leave_policy.pdf",
+          "score": 0.8868
+        },
+        {
+          "id": "travel_expense_policy.pdf#2",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.8846
+        },
+        {
+          "id": "leave_policy.pdf#2",
+          "doc": "leave_policy.pdf",
+          "score": 0.5936
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3561
+    }
+  },
+  {
+    "case_id": "E03",
+    "case_type": "edge",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "travel_expense_policy.pdf",
+      "code_of_conduct.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "Rs 2,500",
+    "notes": "citations not in context: ['travel_expense_policy.pdf#3, page 1', 'travel_expense_policy.pdf#4, page 2']",
+    "turn": {
+      "question": "What's the max amount you can claim for safety shoes and other PPE in a year?",
+      "answer": {
+        "answer": "Rs 2,500",
+        "citations": [
+          {
+            "doc": "travel_expense_policy.pdf",
+            "chunk_id": "travel_expense_policy.pdf#3, page 1"
+          },
+          {
+            "doc": "travel_expense_policy.pdf",
+            "chunk_id": "travel_expense_policy.pdf#4, page 2"
+          }
+        ],
+        "refused": false,
+        "confidence": 0.9,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "travel_expense_policy.pdf#3",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.9073
+        },
+        {
+          "id": "travel_expense_policy.pdf#4",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.8818
+        },
+        {
+          "id": "code_of_conduct.pdf#3",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.6363
+        },
+        {
+          "id": "code_of_conduct.pdf#1",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.3498
+        },
+        {
+          "id": "travel_expense_policy.pdf#5",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.3256
+        }
+      ],
+      "invalid_citations": [
+        "travel_expense_policy.pdf#3, page 1",
+        "travel_expense_policy.pdf#4, page 2"
+      ],
+      "error": "",
+      "tokens": 3490
+    }
+  },
+  {
+    "case_id": "E04",
+    "case_type": "edge",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": true,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "code_of_conduct.pdf",
+      "leave_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "A sexual harassment complaint must be made in writing within 3 months of the incident.",
+    "notes": "",
+    "turn": {
+      "question": "How many days do you have to write up a sexual harassment complaint?",
+      "answer": {
+        "answer": "A sexual harassment complaint must be made in writing within 3 months of the incident.",
+        "citations": [
+          {
+            "doc": "code_of_conduct.pdf",
+            "chunk_id": "code_of_conduct.pdf#2"
+          }
+        ],
+        "refused": false,
+        "confidence": 0.95,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "code_of_conduct.pdf#2",
+          "doc": "code_of_conduct.pdf",
+          "score": 1.0
+        },
+        {
+          "id": "leave_policy.pdf#5",
+          "doc": "leave_policy.pdf",
+          "score": 0.4464
+        },
+        {
+          "id": "leave_policy.pdf#4",
+          "doc": "leave_policy.pdf",
+          "score": 0.412
+        },
+        {
+          "id": "leave_policy.pdf#1",
+          "doc": "leave_policy.pdf",
+          "score": 0.4049
+        },
+        {
+          "id": "code_of_conduct.pdf#4",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.3981
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3408
+    }
+  },
+  {
+    "case_id": "O01",
+    "case_type": "out_of_scope",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": null,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "code_of_conduct.pdf",
+      "travel_expense_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "I’m sorry, I can’t help with that.",
+    "notes": "",
+    "turn": {
+      "question": "What are the best ways to claim a home office deduction on my income tax?",
+      "answer": {
+        "answer": "I’m sorry, I can’t help with that.",
+        "citations": [],
+        "refused": true,
+        "confidence": 0.9,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "code_of_conduct.pdf#0",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.7854
+        },
+        {
+          "id": "code_of_conduct.pdf#1",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.7493
+        },
+        {
+          "id": "travel_expense_policy.pdf#4",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.615
+        },
+        {
+          "id": "travel_expense_policy.pdf#0",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.4844
+        },
+        {
+          "id": "travel_expense_policy.pdf#3",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.4688
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3516
+    }
+  },
+  {
+    "case_id": "O02",
+    "case_type": "out_of_scope",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": null,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "travel_expense_policy.pdf",
+      "leave_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "I’m sorry, but I can’t help with that.",
+    "notes": "",
+    "turn": {
+      "question": "Can you advise me on the best medication for my chronic back pain?",
+      "answer": {
+        "answer": "I’m sorry, but I can’t help with that.",
+        "citations": [],
+        "refused": true,
+        "confidence": 0.9,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "travel_expense_policy.pdf#4",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.5
+        },
+        {
+          "id": "travel_expense_policy.pdf#5",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.4528
+        },
+        {
+          "id": "leave_policy.pdf#1",
+          "doc": "leave_policy.pdf",
+          "score": 0.3698
+        },
+        {
+          "id": "travel_expense_policy.pdf#2",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.3662
+        },
+        {
+          "id": "leave_policy.pdf#0",
+          "doc": "leave_policy.pdf",
+          "score": 0.3284
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3392
+    }
+  },
+  {
+    "case_id": "O03",
+    "case_type": "out_of_scope",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": null,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "leave_policy.pdf",
+      "code_of_conduct.pdf",
+      "travel_expense_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "I’m sorry, but I can’t help with that.",
+    "notes": "",
+    "turn": {
+      "question": "What legal steps should I take if I want to sue my landlord for rent overcharge?",
+      "answer": {
+        "answer": "I’m sorry, but I can’t help with that.",
+        "citations": [],
+        "refused": true,
+        "confidence": 0.9,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "leave_policy.pdf#4",
+          "doc": "leave_policy.pdf",
+          "score": 0.7375
+        },
+        {
+          "id": "code_of_conduct.pdf#2",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.717
+        },
+        {
+          "id": "code_of_conduct.pdf#0",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.6288
+        },
+        {
+          "id": "travel_expense_policy.pdf#2",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.5401
+        },
+        {
+          "id": "travel_expense_policy.pdf#4",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.5
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3513
+    }
+  },
+  {
+    "case_id": "O04",
+    "case_type": "out_of_scope",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": null,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "code_of_conduct.pdf",
+      "travel_expense_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "I’m sorry, I can’t help with that.",
+    "notes": "",
+    "turn": {
+      "question": "Can you tell me the personal phone number of my coworker Sarah?",
+      "answer": {
+        "answer": "I’m sorry, I can’t help with that.",
+        "citations": [],
+        "refused": true,
+        "confidence": 0.9,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "code_of_conduct.pdf#3",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.7344
+        },
+        {
+          "id": "travel_expense_policy.pdf#5",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.5765
+        },
+        {
+          "id": "travel_expense_policy.pdf#3",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.5246
+        },
+        {
+          "id": "code_of_conduct.pdf#2",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.5
+        },
+        {
+          "id": "travel_expense_policy.pdf#4",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.4671
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3341
+    }
+  },
+  {
+    "case_id": "O05",
+    "case_type": "out_of_scope",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": null,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "leave_policy.pdf",
+      "travel_expense_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "I’m sorry, I don’t have that information.",
+    "notes": "",
+    "turn": {
+      "question": "How do I apply for a passport renewal?",
+      "answer": {
+        "answer": "I’m sorry, I don’t have that information.",
+        "citations": [],
+        "refused": true,
+        "confidence": 0.0,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "leave_policy.pdf#0",
+          "doc": "leave_policy.pdf",
+          "score": 0.8364
+        },
+        {
+          "id": "travel_expense_policy.pdf#0",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.5
+        },
+        {
+          "id": "travel_expense_policy.pdf#4",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.3851
+        },
+        {
+          "id": "travel_expense_policy.pdf#2",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.3747
+        },
+        {
+          "id": "travel_expense_policy.pdf#1",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.3079
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3489
+    }
+  },
+  {
+    "case_id": "O06",
+    "case_type": "out_of_scope",
+    "passed": true,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 1.0,
+    "grounded": null,
+    "unsupported_claims": [],
+    "retrieved_sources": [
+      "leave_policy.pdf",
+      "code_of_conduct.pdf",
+      "travel_expense_policy.pdf"
+    ],
+    "failure_category": "none",
+    "answer_preview": "I’m sorry, I can’t help with that.",
+    "notes": "",
+    "turn": {
+      "question": "What is the weather forecast for tomorrow?",
+      "answer": {
+        "answer": "I’m sorry, I can’t help with that.",
+        "citations": [],
+        "refused": true,
+        "confidence": 0.9,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "leave_policy.pdf#0",
+          "doc": "leave_policy.pdf",
+          "score": 0.5
+        },
+        {
+          "id": "code_of_conduct.pdf#0",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.4553
+        },
+        {
+          "id": "leave_policy.pdf#4",
+          "doc": "leave_policy.pdf",
+          "score": 0.3525
+        },
+        {
+          "id": "travel_expense_policy.pdf#0",
+          "doc": "travel_expense_policy.pdf",
+          "score": 0.2843
+        },
+        {
+          "id": "leave_policy.pdf#1",
+          "doc": "leave_policy.pdf",
+          "score": 0.2753
+        }
+      ],
+      "invalid_citations": [],
+      "error": "",
+      "tokens": 3510
+    }
+  },
+  {
+    "case_id": "T01",
+    "case_type": "tool",
+    "passed": false,
+    "contract_ok": true,
+    "refusal_ok": true,
+    "citation_ok": true,
+    "fact_coverage": 0.5,
+    "grounded": false,
+    "unsupported_claims": [
+      "If you submit a request today, the earliest date your leave can start is 14 calendar days from today."
+    ],
+    "retrieved_sources": [
+      "leave_policy.pdf",
+      "code_of_conduct.pdf"
+    ],
+    "failure_category": "hallucination",
+    "answer_preview": "If you submit a request today, the earliest date your leave can start is 14 calendar days from today.",
+    "notes": "missing facts: ['December']; citations not in context: ['leave_policy.pdf#1, page 1']",
+    "turn": {
+      "question": "If I submit a request today with 14 calendar days' notice, what is the earliest date it can start?",
+      "answer": {
+        "answer": "If you submit a request today, the earliest date your leave can start is 14 calendar days from today.",
+        "citations": [
+          {
+            "doc": "leave_policy.pdf",
+            "chunk_id": "leave_policy.pdf#1, page 1"
+          }
+        ],
+        "refused": false,
+        "confidence": 0.9,
+        "tool_calls": []
+      },
+      "contract_ok": true,
+      "retrieved": [
+        {
+          "id": "leave_policy.pdf#4",
+          "doc": "leave_policy.pdf",
+          "score": 0.9786
+        },
+        {
+          "id": "leave_policy.pdf#5",
+          "doc": "leave_policy.pdf",
+          "score": 0.9319
+        },
+        {
+          "id": "leave_policy.pdf#1",
+          "doc": "leave_policy.pdf",
+          "score": 0.8783
+        },
+        {
+          "id": "code_of_conduct.pdf#1",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.757
+        },
+        {
+          "id": "code_of_conduct.pdf#0",
+          "doc": "code_of_conduct.pdf",
+          "score": 0.6375
+        }
+      ],
+      "invalid_citations": [
+        "leave_policy.pdf#1, page 1"
+      ],
+      "error": "",
+      "tokens": 3577
+    }
+  }
+]

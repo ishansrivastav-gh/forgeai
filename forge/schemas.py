@@ -344,6 +344,7 @@ class EvalCase(Base):
 
 class GeneratedCase(Base):
     """LLM output for one generated case (ids/sources are filled in by code)."""
+    excerpt: str = Field("", description="id of the excerpt the question is about, e.g. E2")
     question: str
     key_facts: list[str] = Field(default_factory=list)
     notes: str = ""
@@ -356,6 +357,44 @@ class GeneratedCase(Base):
 
 class GeneratedCases(Base):
     cases: list[GeneratedCase] = Field(default_factory=list)
+
+
+class CrossDocCase(Base):
+    """LLM output: one question that needs BOTH excerpts."""
+    question: str
+    facts_a: list[str] = Field(default_factory=list)
+    facts_b: list[str] = Field(default_factory=list)
+
+    @field_validator("facts_a", "facts_b", mode="before")
+    @classmethod
+    def _lists(cls, v: Any) -> list[str]:
+        return [str(x).strip() for x in _to_list(v) if str(x).strip()]
+
+
+class QuestionList(Base):
+    """LLM output: a plain list of questions (out-of-scope, rephrasings)."""
+    questions: list[str] = Field(default_factory=list)
+
+    @model_validator(mode="before")
+    @classmethod
+    def _find_list(cls, data: Any) -> Any:
+        if isinstance(data, list):
+            return {"questions": data}
+        if isinstance(data, dict) and "questions" not in data:
+            for v in data.values():
+                if isinstance(v, list):
+                    return {"questions": v}
+        return data
+
+    @field_validator("questions", mode="before")
+    @classmethod
+    def _lists(cls, v: Any) -> list[str]:
+        out = []
+        for x in _to_list(v):
+            q = x.get("question", "") if isinstance(x, dict) else x
+            if str(q).strip():
+                out.append(str(q).strip())
+        return out
 
 
 class EvalSet(Base):

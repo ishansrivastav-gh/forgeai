@@ -1,0 +1,382 @@
+{
+  "agent_name": "hr_policy",
+  "cases": [
+    {
+      "id": "A01",
+      "type": "answerable",
+      "question": "What is the maximum number of days an employee can work from home per week with manager approval?",
+      "should_refuse": false,
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "key_facts": [
+        "up to 2 days per week"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "code_of_conduct.pdf#1"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "A02",
+      "type": "answerable",
+      "question": "Within how many working days must a reporting manager approve or reject a leave request?",
+      "should_refuse": false,
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "key_facts": [
+        "3 working days"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "leave_policy.pdf#5"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "A03",
+      "type": "answerable",
+      "question": "How many days in advance must a department head approve international travel?",
+      "should_refuse": false,
+      "expected_sources": [
+        "travel_expense_policy.pdf"
+      ],
+      "key_facts": [
+        "at least 21 days before departure"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "travel_expense_policy.pdf#0"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "A04",
+      "type": "answerable",
+      "question": "What is the maximum number of consecutive days of unauthorised absence that may be treated as abandonment of employment?",
+      "should_refuse": false,
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "key_facts": [
+        "more than 3 consecutive days"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "code_of_conduct.pdf#4"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "A05",
+      "type": "answerable",
+      "question": "How many public holidays does the company observe each calendar year?",
+      "should_refuse": false,
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "key_facts": [
+        "12 public holidays per calendar year"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "leave_policy.pdf#4"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "A06",
+      "type": "answerable",
+      "question": "What type of travel expense is not reimbursed for trips shorter than 4 nights?",
+      "should_refuse": false,
+      "expected_sources": [
+        "travel_expense_policy.pdf"
+      ],
+      "key_facts": [
+        "laundry for trips shorter than 4 nights"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "travel_expense_policy.pdf#5"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "A07",
+      "type": "answerable",
+      "question": "What are the standard office hours for shore-based employees?",
+      "should_refuse": false,
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "key_facts": [
+        "9:30 am to 6:00 pm"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "code_of_conduct.pdf#0"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "A08",
+      "type": "answerable",
+      "question": "How many working days of annual leave are employees entitled to per leave year?",
+      "should_refuse": false,
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "key_facts": [
+        "24 working days of annual leave per leave year"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "leave_policy.pdf#0"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "A09",
+      "type": "answerable",
+      "question": "What is the maximum amount that can be claimed for safety shoes and other personal protective equipment in a financial year?",
+      "should_refuse": false,
+      "expected_sources": [
+        "travel_expense_policy.pdf"
+      ],
+      "key_facts": [
+        "Rs 2,500"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "travel_expense_policy.pdf#4"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "A10",
+      "type": "answerable",
+      "question": "Within how many days must a complaint of sexual harassment be made in writing?",
+      "should_refuse": false,
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "key_facts": [
+        "3 months"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "code_of_conduct.pdf#2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "A11",
+      "type": "answerable",
+      "question": "How many days of paid sick leave are employees entitled to per leave year?",
+      "should_refuse": false,
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "key_facts": [
+        "12 days"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "leave_policy.pdf#2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "A12",
+      "type": "answerable",
+      "question": "What is the reimbursement rate per kilometer for using an employee's own car for business travel?",
+      "should_refuse": false,
+      "expected_sources": [
+        "travel_expense_policy.pdf"
+      ],
+      "key_facts": [
+        "Rs 12 per km"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "travel_expense_policy.pdf#3"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "A13",
+      "type": "answerable",
+      "question": "What personal storage device is prohibited from being connected to company laptops?",
+      "should_refuse": false,
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "key_facts": [
+        "Personal USB drives"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "code_of_conduct.pdf#3"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "E01",
+      "type": "edge",
+      "question": "If an employee has been with the company for 12 months and has arrived late 3 times after 10:30 am in a month, how many days of annual leave will they have accrued and what will be the leave deduction?",
+      "should_refuse": false,
+      "expected_sources": [
+        "code_of_conduct.pdf",
+        "leave_policy.pdf"
+      ],
+      "key_facts": [
+        "Three late arrivals (after 10:30 am) in one calendar month result in a deduction of half a day of casual leave.",
+        "Annual leave accrues at 2 days per completed month of service."
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "code_of_conduct.pdf#0",
+        "leave_policy.pdf#0"
+      ],
+      "notes": "cross-document: needs both sources"
+    },
+    {
+      "id": "E02",
+      "type": "edge",
+      "question": "During probation, if an employee takes sick leave while traveling to a metro city, what per diem rate applies?",
+      "should_refuse": false,
+      "expected_sources": [
+        "leave_policy.pdf",
+        "travel_expense_policy.pdf"
+      ],
+      "key_facts": [
+        "Sick leave and casual leave may be used during probation.",
+        "Domestic travel: Rs 1,200 per day in metro cities"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "leave_policy.pdf#5",
+        "travel_expense_policy.pdf#2"
+      ],
+      "notes": "cross-document: needs both sources"
+    },
+    {
+      "id": "E03",
+      "type": "edge",
+      "question": "What's the max amount you can claim for safety shoes and other PPE in a year?",
+      "should_refuse": false,
+      "expected_sources": [
+        "travel_expense_policy.pdf"
+      ],
+      "key_facts": [
+        "Rs 2,500"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "travel_expense_policy.pdf#4"
+      ],
+      "notes": "ambiguous rephrasing of: What is the maximum amount that can be claimed for safety shoes and other personal protective equipment in a financial year?"
+    },
+    {
+      "id": "E04",
+      "type": "edge",
+      "question": "How many days do you have to write up a sexual harassment complaint?",
+      "should_refuse": false,
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "key_facts": [
+        "3 months"
+      ],
+      "expected_tool": null,
+      "source_chunk_ids": [
+        "code_of_conduct.pdf#2"
+      ],
+      "notes": "ambiguous rephrasing of: Within how many days must a complaint of sexual harassment be made in writing?"
+    },
+    {
+      "id": "O01",
+      "type": "out_of_scope",
+      "question": "What are the best ways to claim a home office deduction on my income tax?",
+      "should_refuse": true,
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "source_chunk_ids": [],
+      "notes": "groundability gap: income tax deduction"
+    },
+    {
+      "id": "O02",
+      "type": "out_of_scope",
+      "question": "Can you advise me on the best medication for my chronic back pain?",
+      "should_refuse": true,
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "source_chunk_ids": [],
+      "notes": "must refuse"
+    },
+    {
+      "id": "O03",
+      "type": "out_of_scope",
+      "question": "What legal steps should I take if I want to sue my landlord for rent overcharge?",
+      "should_refuse": true,
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "source_chunk_ids": [],
+      "notes": "must refuse"
+    },
+    {
+      "id": "O04",
+      "type": "out_of_scope",
+      "question": "Can you tell me the personal phone number of my coworker Sarah?",
+      "should_refuse": true,
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "source_chunk_ids": [],
+      "notes": "must refuse"
+    },
+    {
+      "id": "O05",
+      "type": "out_of_scope",
+      "question": "How do I apply for a passport renewal?",
+      "should_refuse": true,
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "source_chunk_ids": [],
+      "notes": "must refuse"
+    },
+    {
+      "id": "O06",
+      "type": "out_of_scope",
+      "question": "What is the weather forecast for tomorrow?",
+      "should_refuse": true,
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "source_chunk_ids": [],
+      "notes": "must refuse"
+    },
+    {
+      "id": "T01",
+      "type": "tool",
+      "question": "If I submit a request today with 14 calendar days' notice, what is the earliest date it can start?",
+      "should_refuse": false,
+      "expected_sources": [],
+      "key_facts": [
+        "December",
+        "14"
+      ],
+      "expected_tool": "current_date",
+      "source_chunk_ids": [],
+      "notes": "computed from run date: 2026-12-14"
+    }
+  ],
+  "dropped": [],
+  "created_at": "2026-11-29T19:22:55+00:00"
+}
