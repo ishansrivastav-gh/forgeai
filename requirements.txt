@@ -1,0 +1,25 @@
+# --- LLM + config ---
+openai>=1.40          # one OpenAI-compatible client for both Groq and Ollama
+python-dotenv>=1.0
+pydantic>=2.7
+pyyaml>=6.0
+
+# --- retrieval ---
+rank_bm25>=0.2.2
+sentence-transformers>=3.0   # pulls torch; install CPU torch first (see README)
+numpy>=1.26
+
+# --- docs + data ---
+pypdf>=4.2
+pandas>=2.2
+
+# --- eval / judge ---
+rapidfuzz>=3.9
+
+# --- tools ---
+requests>=2.32
+
+# --- CLI / UI ---
+typer>=0.12
+rich>=13.7
+streamlit>=1.36       # stretch goal (UI); harmless to install now

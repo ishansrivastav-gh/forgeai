@@ -1,0 +1,12 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+.ipynb_checkpoints/
+.vscode/
+runs/_llm_calls.jsonl
+runs/_smoke/
+*.egg-info/
