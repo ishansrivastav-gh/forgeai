@@ -469,6 +469,18 @@ class IterationLog(Base):
     timestamp: str = Field(default_factory=now_iso)
 
 
+class SectionRewrite(Base):
+    """LLM output: new text for one system-prompt section (R6 prompt patches)."""
+    text: str
+
+    @field_validator("text", mode="before")
+    @classmethod
+    def _join(cls, v: Any) -> str:
+        if isinstance(v, (list, tuple)):
+            return "\n".join(f"- {str(x).strip()}" for x in v if str(x).strip())
+        return str(v or "").strip()
+
+
 class Scorecard(Base):
     agent_name: str
     iteration: int
@@ -493,7 +505,7 @@ def save_json(obj: BaseModel | list[BaseModel], path: str | Path) -> Path:
 
 
 def load_json(cls: type[M], path: str | Path) -> M:
-    return cls.model_validate_json(Path(path).read_text(encoding="utf-8"))
+    return cls.model_validate_json(Path(path).read_text(encoding="utf-8-sig"))
 
 
 # =============================================================== self-test

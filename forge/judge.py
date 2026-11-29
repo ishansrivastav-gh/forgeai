@@ -29,7 +29,7 @@ from collections import Counter
 from pathlib import Path
 
 from forge.ingest import ROOT
-from forge.llm import LLMClient, LLMValidationError, load_prompt
+from forge.llm import LLMClient, LLMValidationError, QuotaExhausted, load_prompt
 from forge.matching import fact_coverage, looks_like_refusal
 from forge.runner import AgentRunner, TurnResult
 from forge.schemas import (AgentAnswer, AgentDefinition, EvalCase, EvalSet, GroundednessVerdict, JudgeResult,
@@ -54,6 +54,8 @@ def groundedness(turn: TurnResult, judge: LLMClient) -> GroundednessVerdict | No
                                                     answer=turn.answer.answer[:ANSWER_MAX_CHARS])}]
     try:
         return judge.complete_json(msgs, GroundednessVerdict, tag="judge_groundedness", max_tokens=2500)
+    except QuotaExhausted:
+        raise
     except Exception:  # invalid output or API error: caller counts it as not grounded
         return None
 
@@ -144,6 +146,8 @@ def run_evals(agent: AgentDefinition, evals: EvalSet, iteration: int = 0, agent_
     for i, case in enumerate(evals.cases, 1):
         try:
             turn = runner.ask(case.question)
+        except QuotaExhausted:
+            raise  # no point scoring 24 failures caused by an empty quota: stop the run loudly
         except Exception as e:  # one bad API reply must not kill the whole run: count it as a contract failure
             turn = TurnResult(case.question, AgentAnswer(answer="", confidence=0.0), contract_ok=False,
                               error=f"{type(e).__name__}: {e}"[:300])

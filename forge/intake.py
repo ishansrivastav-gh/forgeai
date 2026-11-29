@@ -154,7 +154,7 @@ def run_intake(data_dir: str | Path, mode: Mode = "auto", answers_path: str | Pa
     (out_dir / "intake_transcript.json").write_text(json.dumps({
         "mode": mode, "data_dir": str(data_dir), "questions": questions,
         "answers": [a.model_dump() for a in assumptions], "tokens": llm.usage.as_dict(),
-    }, indent=2, ensure_ascii=False), encoding="utf-8-sig")
+    }, indent=2, ensure_ascii=False), encoding="utf-8")
     return req
 
 

@@ -48,6 +48,13 @@ class LLMValidationError(RuntimeError):
     """The model failed to produce schema-valid JSON after the repair retry."""
 
 
+class QuotaExhausted(RuntimeError):
+    """Provider asked us to wait far longer than a per-minute burst: a daily/plan quota is spent."""
+
+
+MAX_RETRY_WAIT = float(os.getenv("FORGE_MAX_RETRY_WAIT", "120"))
+
+
 # ---------------------------------------------------------------- helpers
 def load_prompt(name: str, **variables: Any) -> str:
     """Load prompts/<name>.md and fill {{var}} placeholders. Missing vars raise."""
@@ -212,6 +219,12 @@ class LLMClient:
                     self._log({"event": "api_error", "tag": tag, "error": f"{type(e).__name__}: {str(e)[:300]}"})
                     raise
                 wait = self._retry_after(e) or min(2 ** attempt * 2, 30)
+                if isinstance(e, RateLimitError) and wait > MAX_RETRY_WAIT:
+                    self._log({"event": "quota_exhausted", "tag": tag, "retry_after_s": wait})
+                    raise QuotaExhausted(
+                        f"{self.provider} asked to wait {wait:.0f}s on {self.model}: the daily/plan token quota is "
+                        f"used up. Check https://console.groq.com/settings/limits, upgrade the plan, or switch "
+                        f"AGENT_MODEL/JUDGE_MODEL in .env, then re-run.") from e
                 print(f"[llm] {type(e).__name__} on {self.model}; retry {attempt}/{self.max_api_retries} in {wait:.0f}s",
                       file=sys.stderr)
                 time.sleep(wait)

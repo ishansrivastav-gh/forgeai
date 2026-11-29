@@ -93,7 +93,12 @@ class AgentRunner:
                               contract_ok=False, retrieved=retrieved, error=str(e)[:300],
                               tokens=self.llm.usage.total_tokens - before)
 
-        # citations must point at chunks that were actually in the context
+        # normalise ids the model mangles ("x.pdf#1, page 1", "1"), then check they were in the context
+        for c in reply.citations:
+            cid = c.chunk_id.split(",")[0].strip().strip("[]")
+            if cid.isdigit():
+                cid = f"{c.doc}#{cid}"
+            c.chunk_id = cid
         ids = {h.chunk.id for h in hits}
         docs = {h.chunk.doc for h in hits}
         invalid = [c.chunk_id or c.doc for c in reply.citations
