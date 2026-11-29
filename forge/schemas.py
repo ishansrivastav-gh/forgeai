@@ -161,8 +161,62 @@ class ToolChoice(Base):
 
 
 class ToolSelection(Base):
-    """LLM output: proposed tools (before deterministic gates)."""
+    """LLM output: proposed tools (before deterministic gates). Unknown names are dropped."""
     tools: list[ToolChoice] = Field(default_factory=list)
+
+    @model_validator(mode="before")
+    @classmethod
+    def _find_list(cls, data: Any) -> Any:
+        """Accept the list under any key ("selected_tools", "tool_calls"...) or bare."""
+        if isinstance(data, list):
+            return {"tools": data}
+        if isinstance(data, dict) and "tools" not in data:
+            for v in data.values():
+                if isinstance(v, list):
+                    return {"tools": v}
+        return data
+
+    @field_validator("tools", mode="before")
+    @classmethod
+    def _known(cls, v: Any) -> list:
+        known = {"csv_lookup", "calculator", "weather", "current_date"}
+        out = []
+        for t in _to_list(v):
+            if isinstance(t, str):
+                t = {"name": t}
+            if isinstance(t, dict):
+                name = str(t.get("name", "")).strip().lower().replace(" ", "_")
+                name = next((k for k in known if name.startswith(k)), name)  # "weather_api" -> weather
+                if name in known:
+                    out.append({**t, "name": name})
+        return out
+
+
+class ToolCallPlan(Base):
+    tool: str
+    args: dict[str, Any] = Field(default_factory=dict)
+
+    @field_validator("args", mode="before")
+    @classmethod
+    def _args(cls, v: Any) -> dict:
+        return v if isinstance(v, dict) else {}
+
+
+class ToolPlan(Base):
+    """LLM output at chat time: which tool calls (0-3) to run before answering."""
+    calls: list[ToolCallPlan] = Field(default_factory=list)
+
+    @model_validator(mode="before")
+    @classmethod
+    def _find_list(cls, data: Any) -> Any:
+        """Accept the list under any key ("selected_tools", "tool_calls"...) or bare."""
+        if isinstance(data, list):
+            return {"calls": data}
+        if isinstance(data, dict) and "calls" not in data:
+            for v in data.values():
+                if isinstance(v, list):
+                    return {"calls": v}
+        return data
 
 
 class SystemPromptSections(Base):
@@ -171,6 +225,15 @@ class SystemPromptSections(Base):
     refusal_rules: str
     grounding_rules: str
     format_rules: str
+
+    @field_validator("role", "scope", "refusal_rules", "grounding_rules", "format_rules", mode="before")
+    @classmethod
+    def _join(cls, v: Any) -> str:
+        if isinstance(v, (list, tuple)):
+            return "\n".join(f"- {str(x).strip()}" for x in v if str(x).strip())
+        if isinstance(v, dict):
+            return "\n".join(f"- {k}: {x}" for k, x in v.items())
+        return str(v or "").strip()
 
     SECTION_ORDER: ClassVar[tuple[str, ...]] = ("role","scope", "refusal_rules", "grounding_rules", "format_rules")
 
@@ -204,13 +267,12 @@ class Citation(Base):
 _CONF_WORDS = {"low": 0.3, "medium": 0.6, "med": 0.6, "high": 0.9}
 
 
-class AgentAnswer(Base):
-    """What a generated agent must return on every turn (the output contract)."""
+class AgentReply(Base):
+    """What the agent LLM must return on every turn (the output contract)."""
     answer: str
     citations: list[Citation] = Field(default_factory=list)
     refused: bool = False
     confidence: float = Field(0.5, ge=0.0, le=1.0)
-    tool_calls: list[dict[str, Any]] = Field(default_factory=list)
 
     @field_validator("citations", mode="before")
     @classmethod
@@ -237,6 +299,11 @@ class AgentAnswer(Base):
         if isinstance(v, str):
             return v.strip().lower() in {"true", "yes", "1"}
         return bool(v)
+
+
+class AgentAnswer(AgentReply):
+    """AgentReply plus what the runner did (tool calls are recorded by code, not the model)."""
+    tool_calls: list[dict[str, Any]] = Field(default_factory=list)
 
 
 class AgentDefinition(Base):
