@@ -1,0 +1,57 @@
+{
+  "iteration": 0,
+  "n": 10,
+  "agreement_pct": 70.0,
+  "rows": [
+    {
+      "case_id": "A11",
+      "judge_grounded": true,
+      "human_agrees": true
+    },
+    {
+      "case_id": "A05",
+      "judge_grounded": true,
+      "human_agrees": true
+    },
+    {
+      "case_id": "A13",
+      "judge_grounded": true,
+      "human_agrees": false
+    },
+    {
+      "case_id": "T01",
+      "judge_grounded": false,
+      "human_agrees": true
+    },
+    {
+      "case_id": "A01",
+      "judge_grounded": true,
+      "human_agrees": true
+    },
+    {
+      "case_id": "A02",
+      "judge_grounded": true,
+      "human_agrees": true
+    },
+    {
+      "case_id": "A09",
+      "judge_grounded": true,
+      "human_agrees": true
+    },
+    {
+      "case_id": "E03",
+      "judge_grounded": true,
+      "human_agrees": true
+    },
+    {
+      "case_id": "A06",
+      "judge_grounded": true,
+      "human_agrees": false
+    },
+    {
+      "case_id": "E01",
+      "judge_grounded": true,
+      "human_agrees": false
+    }
+  ]
+}

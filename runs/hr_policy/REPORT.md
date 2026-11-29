@@ -71,7 +71,7 @@ No optimizer iterations were run.
 
 - Deterministic checks first: output contract, refusal flag (or refusal wording), expected-source citation, key-fact coverage (numbers compared numerically, text normalised + fuzzy).
 - LLM judge checks only groundedness, claim by claim (binary rubric). Bias defences: a **different model family** from the agent (self-preference), one answer at a time with no pairwise comparison (position bias), answers truncated to a fixed length before judging (verbosity bias), temperature 0, and the judge never sees which agent version answered. Final verdict = deterministic AND judge.
-- Hand-checked agreement: **not yet measured** (run `python cli.py handcheck runs/<name>`).
+- **Hand-checked agreement: 70.0%** on 10 groundedness verdicts (iteration 0), see `judge_handcheck.json`.
 
 ## 9. Known limitations
 
